@@ -1,0 +1,10 @@
+Name: CryptoMem
+Symbol: MEM
+Chain: Base Mainnet (chainId 8453)
+Decimals: 18
+Contract: 0xE9DD032aDf19907bEe03D439f557498B94f82839
+
+Description:
+Plain ERC-20 token without taxes/blacklists.
+A meme experiment about “blockchain memory”.
+No promises of profit. Cultural/experimental only.
